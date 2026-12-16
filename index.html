@@ -1,215 +1,243 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <title>Kaixin Yao</title>
-  <meta name="author" content="Kaixin Yao">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body,
-    td,
-    th,
-    tr,
-    p {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 14px;
-    }
-
-    strong {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 14px;
-    }
-
-    heading {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 22px;
-    }
-
-    papertitle {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    name {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 32px;
-    }
-
-    .one {
-      width: 160px;
-      height: 160px;
-      position: relative;
-    }
-
-    .two {
-      width: 160px;
-      height: 160px;
-      position: absolute;
-      transition: opacity .2s ease-in-out;
-      -moz-transition: opacity .2s ease-in-out;
-      -webkit-transition: opacity .2s ease-in-out;
-    }
-
-    .fade {
-      transition: opacity .2s ease-in-out;
-      -moz-transition: opacity .2s ease-in-out;
-      -webkit-transition: opacity .2s ease-in-out;
-    }
-
-    span.highlight {
-      background-color: #ffffd0;
-    }
-
-    .paper-image { transition: opacity 0.3s; }
-    .paper-image:hover { opacity: 1; }
-  </style>
+  <title>Kaixin Yao — Computer Graphics &amp; Vision</title>
+  <meta name="author" content="Kaixin Yao">
+  <meta name="description" content="Kaixin Yao, fourth-year PhD student at ShanghaiTech University. Research on 3D reconstruction, generative modeling, and neural rendering.">
+  <link rel="canonical" href="https://yaokxx.github.io/">
+  <link rel="icon" type="image/svg+xml" href="image/mark.svg">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="preview.js" defer></script>
 </head>
-<body>
-  <table style="width:100%;max-width:800px;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-    <tbody>
-      <tr>
-        <td style="padding:2.5%;width:60%;vertical-align:middle">
-          <p style="text-align:center">
-            <span style="font-size:1.5em;font-weight:bold;">Kaixin Yao</span>
-          </p>
-          <p>
-            I am a third-year PhD student at ShanghaiTech University (Suppose to be graduated at 2028 XD).
-          </p>
-          <p>
-            I have the privilege of joining the VRVC since 2021, conducting research under the guidance of Prof. Jingyi Yu and Prof. Lan Xu. Contact me at yaokxx@163.com.
-          </p>
-          <p style="text-align:center">
-            Email: yaokxx@163.com &nbsp;/&nbsp;
-            GitHub: yaokxx
-          </p>
-        </td>
-        <td style="padding:2.5%;width:40%;vertical-align:middle;text-align:center">
-          <img style="width:100%;max-width:200px;border-radius:50%;" alt="profile photo" src="image/yaokx.jpg">
-        </td>
-      </tr>
-    </tbody>
-  </table>
+<body id="top">
+  <a href="#about" class="skip">Skip to content</a>
+  <header>
+    <a href="#top" aria-label="Kaixin Yao, home"><img src="image/mark.svg" alt="" width="30" height="34"></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <table style="width:100%;max-width:800px;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;">
-          <h2>Research</h2>
-          <p>
-            I am currently conducting research in computer vision and computational graphics.
-          </p>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+  <main>
+    <section id="about" aria-labelledby="name">
+      <div class="identity">
+        <p class="label">Computer Graphics &amp; Vision</p>
+        <h1 id="name">Kaixin Yao<span aria-hidden="true">.</span></h1>
+        <p class="role"><strong>Fourth-year PhD student</strong> <span aria-hidden="true">/</span> ShanghaiTech University</p>
+      </div>
+      <img class="portrait" src="image/web/portrait.webp" width="620" height="687" alt="Kaixin Yao" fetchpriority="high">
+      <div class="bio">
+        <p class="lead">I study how to <em>reconstruct 3D scenes</em> from a single photo and <em>generate textures</em> that look consistent from every angle.</p>
+        <p>I joined VRVC in 2021 and am advised by
+          <a href="https://www.yu-jingyi.com/">Prof. Jingyi Yu</a> and
+          <a href="https://sist.shanghaitech.edu.cn/xulan1_en/main.htm">Prof. Lan Xu</a>.
+          I expect to graduate in 2028.</p>
+        <div class="links">
+          <a href="mailto:yaokxx@163.com">Email</a>
+          <a href="https://github.com/yaokxx">GitHub</a>
+        </div>
+      </div>
+    </section>
 
-  <table style="width:100%;max-width:800px;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-    <tbody>
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/Sig2025.png" width="160" class="paper-image" alt="CAST paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image</strong>
-          <br>
-          <strong>Kaixin Yao*</strong>, Longwen Zhang*, Xinhao Yan, Yan Zeng, Qixuan Zhang, Wei Yang, Lan Xu†, Jiayuan Gu†, Jingyi Yu†
-          <br>
-          <em>SIGGRAPH 2025 (Journal Track, Best Paper)</em>
-        </td>
-      </tr>
+    <section class="selected" aria-labelledby="selected-title">
+      <h2 class="label" id="selected-title">Selected work</h2>
+      <div class="projects">
+        <a href="#cast" class="feature">
+          <span class="cover"><img src="image/web/cast.webp" width="1400" height="504" alt="A mosaic of reconstructed rooms and objects"></span>
+          <span class="caption"><strong>CAST</strong> 3D scene reconstruction</span>
+        </a>
+        <a href="#tapestry" class="feature">
+          <span class="cover"><img src="image/web/tapestry-detail.webp" width="840" height="473" alt="A textured toy car with a miniature driver"></span>
+          <span class="caption"><strong>TAPESTRY</strong> 3D texture generation</span>
+        </a>
+        <a href="#dresscode" class="feature">
+          <span class="cover"><img src="image/web/dresscode.webp" width="1104" height="506" alt="Garments generated from a text description"></span>
+          <span class="caption"><strong>DressCode</strong> Garment generation</span>
+        </a>
+      </div>
+    </section>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/bgtriangle.png" width="160" class="paper-image" alt="BG-Triangle paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>BG-Triangle: Bézier Gaussian Triangle for 3D Vectorization and Rendering</strong>
-          <br>
-          Minye Wu*, Haizhao Dai*, <strong>Kaixin Yao</strong>, Tinne Tuytelaars†, Jingyi Yu†
-          <br>
-          <em>CVPR 2025</em>
-        </td>
-      </tr>
+    <section id="publications" aria-labelledby="pub-title">
+      <div class="section-heading">
+        <h2 id="pub-title">Publications</h2>
+        <nav aria-label="Publication years">
+          <a href="#year-2026">2026</a>
+          <a href="#year-2025">2025</a>
+          <a href="#year-2024">2024</a>
+          <a href="#year-2023">2023</a>
+          <a href="#year-2022">2022</a>
+        </nav>
+      </div>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/Sigasia.jpg" width="160" class="paper-image" alt="V^3 paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>V^3: Viewing Volumetric Videos on Mobiles via Streamable 2D Dynamic Gaussians</strong>
-          <br>
-          Penghao Wang*, Zhirui Zhang*, Liao Wang*, <strong>Kaixin Yao</strong>, Siyuan Xie, Jingyi Yu†, Minye Wu†, Lan Xu†
-          <br>
-          <em>SIGGRAPH Asia 2024 (ACM Transactions on Graphics)</em>
-        </td>
-      </tr>
+      <section class="year" id="year-2026" aria-labelledby="label-2026">
+        <h3 id="label-2026">2026</h3>
+        <div>
+          <article id="tapestry">
+            <div>
+              <p class="venue">arXiv preprint</p>
+              <h4><a href="https://arxiv.org/abs/2603.17735">TAPESTRY: From Geometry to Appearance via Consistent Turntable Videos</a></h4>
+              <p class="authors">Yan Zeng*, Haoran Jiang*, <strong>Kaixin Yao*</strong>, Qixuan Zhang, Longwen Zhang, Lan Xu, Jingyi Yu</p>
+              <p class="summary" hidden>Given an untextured mesh, TAPESTRY generates a video of the object rotating. It combines the views into a texture map so that details line up across the surface.</p>
+              <div class="links">
+                <a href="https://zerone182.github.io/TAPESTRY/">Project</a>
+                <a href="https://arxiv.org/abs/2603.17735">arXiv</a>
+              </div>
+            </div>
+            <img src="image/web/tapestry.webp" width="1100" height="503" alt="TAPESTRY turns a mesh into a textured toy car using multiple views" loading="lazy">
+          </article>
+        </div>
+      </section>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/SIGGRAPH2024.png" width="160" class="paper-image" alt="DressCode paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>DressCode: Autoregressively Sewing and Generating Garments from Text Guidance</strong>
-          <br>
-          Kai He, <strong>Kaixin Yao</strong>, Qixuan Zhang, Jingyi Yu, Lingjie Liu, Lan Xu
-          <br>
-          <em>SIGGRAPH 2024 (Journal Track, Best Paper Honorable Mention)</em>
-        </td>
-      </tr>
+      <section class="year" id="year-2025" aria-labelledby="label-2025">
+        <h3 id="label-2025">2025</h3>
+        <div>
+          <article id="cast">
+            <div>
+              <p class="venue">SIGGRAPH · Journal Track <span class="award">Best Paper</span></p>
+              <h4><a href="https://arxiv.org/abs/2502.12894">CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image</a></h4>
+              <p class="authors"><strong>Kaixin Yao*</strong>, Longwen Zhang*, Xinhao Yan, Yan Zeng, Qixuan Zhang, Wei Yang, Lan Xu†, Jiayuan Gu†, Jingyi Yu†</p>
+              <p class="summary" hidden>CAST reconstructs a 3D scene from one photograph. It models objects separately and places them together, preserving their relative sizes, positions, and physical relationships.</p>
+              <div class="links">
+                <a href="https://sites.google.com/view/cast4">Project</a>
+                <a href="https://arxiv.org/abs/2502.12894">arXiv</a>
+              </div>
+            </div>
+            <img src="image/web/cast.webp" width="1400" height="504" alt="Reconstructed indoor scenes and individual objects" loading="lazy">
+          </article>
+          <article id="bg-triangle">
+            <div>
+              <p class="venue">CVPR</p>
+              <h4><a href="https://arxiv.org/abs/2503.13961">BG-Triangle: Bézier Gaussian Triangle for 3D Vectorization and Rendering</a></h4>
+              <p class="authors">Minye Wu*, Haizhao Dai*, <strong>Kaixin Yao</strong>, Tinne Tuytelaars†, Jingyi Yu†</p>
+              <p class="summary" hidden>BG-Triangle combines curved Bézier triangles with Gaussian splatting. The triangles describe sharp boundaries while the Gaussians render the surfaces between them.</p>
+              <div class="links">
+                <a href="https://wuminye.github.io/projects/BGTriangle/">Project</a>
+                <a href="https://arxiv.org/abs/2503.13961">arXiv</a>
+                <a href="https://github.com/wuminye/bg-triangle">Code</a>
+              </div>
+            </div>
+            <img src="image/web/bg-triangle.webp" width="900" height="488" alt="A model of a bulldozer shown as surface patches, lines, and a final rendering" loading="lazy">
+          </article>
+        </div>
+      </section>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/CVPR2024.png" width="160" class="paper-image" alt="VideoRF paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>VideoRF: Rendering Dynamic Radiance Fields as 2D Feature Video Streams</strong>
-          <br>
-          Liao Wang*, <strong>Kaixin Yao*</strong>, Chengcheng Guo, Zhirui Zhang, Qiang Hu, Jingyi Yu, Lan Xu†, Minye Wu†
-          <br>
-          <em>CVPR 2024</em>
-        </td>
-      </tr>
+      <section class="year" id="year-2024" aria-labelledby="label-2024">
+        <h3 id="label-2024">2024</h3>
+        <div>
+          <article id="v3">
+            <div>
+              <p class="venue">SIGGRAPH Asia · ACM Transactions on Graphics</p>
+              <h4><a href="https://arxiv.org/abs/2409.13648">V³: Viewing Volumetric Videos on Mobiles via Streamable 2D Dynamic Gaussians</a></h4>
+              <p class="authors">Penghao Wang*, Zhirui Zhang*, Liao Wang*, <strong>Kaixin Yao</strong>, Siyuan Xie, Jingyi Yu†, Minye Wu†, Lan Xu†</p>
+              <p class="summary" hidden>V³ arranges dynamic Gaussians on a 2D grid so they can travel through a standard video stream. Viewers can change their viewpoint while watching volumetric video on a phone.</p>
+              <div class="links">
+                <a href="https://authoritywang.github.io/v3/">Project</a>
+                <a href="https://arxiv.org/abs/2409.13648">arXiv</a>
+                <a href="https://github.com/AuthorityWang/VideoGS">Code</a>
+              </div>
+            </div>
+            <img src="image/web/v3.webp" width="900" height="388" alt="People viewing and sharing volumetric videos on phones" loading="lazy">
+          </article>
+          <article id="dresscode">
+            <div>
+              <p class="venue">SIGGRAPH · Journal Track <span class="award">Best Paper Honorable Mention</span></p>
+              <h4><a href="https://arxiv.org/abs/2401.16465">DressCode: Autoregressively Sewing and Generating Garments from Text Guidance</a></h4>
+              <p class="authors">Kai He, <strong>Kaixin Yao</strong>, Qixuan Zhang, Jingyi Yu, Lingjie Liu, Lan Xu</p>
+              <p class="summary" hidden>DressCode turns a written description into sewing patterns and fabric textures. The patterns can be edited and sewn together in simulation to dress a 3D character.</p>
+              <div class="links">
+                <a href="https://ihe-kaii.github.io/DressCode/">Project</a>
+                <a href="https://arxiv.org/abs/2401.16465">arXiv</a>
+                <a href="https://github.com/IHe-KaiI/DressCode">Code</a>
+              </div>
+            </div>
+            <img src="image/web/dresscode.webp" width="1104" height="506" alt="Five simulated outfits for a dance party" loading="lazy">
+          </article>
+          <article id="videorf">
+            <div>
+              <p class="venue">CVPR</p>
+              <h4><a href="https://arxiv.org/abs/2312.01407">VideoRF: Rendering Dynamic Radiance Fields as 2D Feature Video Streams</a></h4>
+              <p class="authors">Liao Wang*, <strong>Kaixin Yao*</strong>, Chengcheng Guo, Zhirui Zhang, Qiang Hu, Jingyi Yu, Lan Xu†, Minye Wu†</p>
+              <p class="summary" hidden>VideoRF encodes a changing 3D scene as a sequence of 2D feature images. Devices can use their existing video decoders to play the stream and render new views.</p>
+              <div class="links">
+                <a href="https://aoliao12138.github.io/VideoRF/">Project</a>
+                <a href="https://arxiv.org/abs/2312.01407">arXiv</a>
+              </div>
+            </div>
+            <img src="image/web/videorf.webp" width="1000" height="339" alt="A dynamic scene encoded as video and rendered on mobile devices" loading="lazy">
+          </article>
+        </div>
+      </section>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/CVPR2023.png" width="160" class="paper-image" alt="Instant-NVR paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>Instant-NVR: Instant Neural Volumetric Rendering for Human-object Interactions from Monocular RGBD Stream</strong>
-          <br>
-          Yuheng Jiang*, <strong>Kaixin Yao*</strong>, Zhuo Su, Zhehao Shen, Haimin Luo, Lan Xu
-          <br>
-          <em>CVPR 2023</em>
-        </td>
-      </tr>
+      <section class="year" id="year-2023" aria-labelledby="label-2023">
+        <h3 id="label-2023">2023</h3>
+        <div>
+          <article id="instant-nvr">
+            <div>
+              <p class="venue">CVPR</p>
+              <h4><a href="https://arxiv.org/abs/2304.03184">Instant-NVR: Instant Neural Volumetric Rendering for Human-Object Interactions from Monocular RGBD Stream</a></h4>
+              <p class="authors">Yuheng Jiang*, <strong>Kaixin Yao*</strong>, Zhuo Su, Zhehao Shen, Haimin Luo, Lan Xu</p>
+              <p class="summary" hidden>Instant-NVR captures a person interacting with an object using a single color and depth camera. It tracks both as they move and renders the interaction from new viewpoints.</p>
+              <div class="links">
+                <a href="https://nowheretrix.github.io/Instant-NVR/">Project</a>
+                <a href="https://arxiv.org/abs/2304.03184">arXiv</a>
+              </div>
+            </div>
+            <img src="image/web/instant-nvr.webp" width="1000" height="382" alt="Tracking and rendering a person interacting with a chair" loading="lazy">
+          </article>
+          <article id="relighting">
+            <div>
+              <p class="venue">International Journal of Computer Vision</p>
+              <h4><a href="https://link.springer.com/article/10.1007/s11263-022-01730-5">Free-view Face Relighting Using a Hybrid Parametric Neural Model on a SMALL-OLAT Dataset</a></h4>
+              <p class="authors">Youjia Wang, Kai He, Taotao Zhou, <strong>Kaixin Yao</strong>, Nianyi Li, Lan Xu, Jingyi Yu</p>
+              <p class="summary" hidden>We combine a parametric face model with neural rendering to change both the lighting and the viewpoint of a portrait. The model learns from a small collection of faces photographed under individual lights.</p>
+              <div class="links">
+                <a href="https://miaoing.github.io/Free-view-Face-Relighting-using-a-Hybrid-Parametric-Neural-Model-on-a-SMALL-OLAT-Dataset/">Project</a>
+                <a href="https://miaoing.github.io/Free-view-Face-Relighting-using-a-Hybrid-Parametric-Neural-Model-on-a-SMALL-OLAT-Dataset/IJCV2022_freeview.pdf">PDF</a>
+              </div>
+            </div>
+            <img src="image/web/relighting.webp" width="630" height="606" alt="One portrait rendered with different lighting and viewpoints" loading="lazy">
+          </article>
+        </div>
+      </section>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/HPRAM.jpg" width="160" class="paper-image" alt="HPRAM paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>Human Performance Modeling and Rendering via Neural Animated Mesh</strong>
-          <br>
-          Fuqiang Zhao, Yuheng Jiang, <strong>Kaixin Yao</strong>, Jiakai Zhang, Liao Wang, Haizhao Dai, Yuhui Zhong, Yingliang Zhang, Minye Wu, Lan Xu, Jingyi Yu
-          <br>
-          <em>SIGGRAPH Asia 2022</em>
-        </td>
-      </tr>
+      <section class="year" id="year-2022" aria-labelledby="label-2022">
+        <h3 id="label-2022">2022</h3>
+        <div>
+          <article id="neuralam">
+            <div>
+              <p class="venue">SIGGRAPH Asia</p>
+              <h4><a href="https://arxiv.org/abs/2209.08468">Human Performance Modeling and Rendering via Neural Animated Mesh</a></h4>
+              <p class="authors">Fuqiang Zhao, Yuheng Jiang, <strong>Kaixin Yao</strong>, Jiakai Zhang, Liao Wang, Haizhao Dai, Yuhui Zhong, Yingliang Zhang, Minye Wu, Lan Xu, Jingyi Yu</p>
+              <p class="summary" hidden>Neural Animated Mesh represents a captured performance with a moving mesh and learned appearance. The representation supports playback from different viewpoints in graphics applications.</p>
+              <div class="links">
+                <a href="https://zhaofuq.github.io/NeuralAM/">Project</a>
+                <a href="https://arxiv.org/abs/2209.08468">arXiv</a>
+              </div>
+            </div>
+            <img src="image/web/neuralam.webp" width="900" height="516" alt="Animated meshes of a dancer and their use in augmented reality" loading="lazy">
+          </article>
+        </div>
+      </section>
+      <p class="key">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+    </section>
+  </main>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle;text-align:center">
-          <img src="image/IJCV2022.png" width="160" class="paper-image" alt="Neural Relighting paper">
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>Neural Relighting and Expression Transfer on Video Portraits</strong>
-          <br>
-          Youjia Wang, Kai He, Taotao Zhou, <strong>Kaixin Yao</strong>, Nianyi Li, Lan Xu, Jingyi Yu
-          <br>
-          <em>IJCV 2022</em>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+  <footer id="contact">
+    <h2>Contact</h2>
+    <div class="links">
+      <a href="mailto:yaokxx@163.com">yaokxx@163.com</a>
+      <a href="https://github.com/yaokxx">GitHub</a>
+    </div>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog>
+    <form method="dialog"><button autofocus aria-label="Close project">×</button></form>
+    <div class="detail"></div>
+  </dialog>
 </body>
 </html>
